@@ -1,0 +1,50 @@
+{
+  "title": "Asynchronous Programming Fundamentals",
+  "concept_map": {
+    "key_ideas": [
+      "Event loop",
+      "Non-blocking I/O",
+      "Promises and Futures",
+      "Async/Await syntax",
+      "Concurrency versus Parallelism"
+    ],
+    "prerequisites": [
+      "Call stack execution",
+      "Callback functions",
+      "Thread basics",
+      "Input/Output operations"
+    ]
+  },
+  "misconceptions": [
+    "Asynchronous programming requires multiple CPU cores to execute.",
+    "An event loop executes multiple callbacks simultaneously.",
+    "Using async keywords converts execution into blocking synchronous code.",
+    "Asynchronous operations always run faster than synchronous operations."
+  ],
+  "rubric": [
+    {
+      "text": "Defines asynchronous programming as initiating a task without blocking main execution.",
+      "weight": 3
+    },
+    {
+      "text": "Explains that concurrency can occur on a single CPU core using non-blocking operations.",
+      "weight": 3
+    },
+    {
+      "text": "Identifies input-output tasks as the main target for asynchronous execution.",
+      "weight": 3
+    },
+    {
+      "text": "States that an event loop processes callbacks sequentially from a queue.",
+      "weight": 2
+    },
+    {
+      "text": "Clarifies that async syntax returns unresolved promise objects.",
+      "weight": 2
+    },
+    {
+      "text": "Notes that task scheduling overhead can reduce speed for short calculations.",
+      "weight": 1
+    }
+  ]
+}

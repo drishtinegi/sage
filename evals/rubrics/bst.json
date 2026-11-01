@@ -1,0 +1,54 @@
+{
+  "title": "Binary Search Trees",
+  "concept_map": {
+    "key_ideas": [
+      "Binary Search Tree Property",
+      "In-order Traversal",
+      "Tree Search and Insertion",
+      "Node Deletion Strategies",
+      "Time Complexity and Tree Balance"
+    ],
+    "prerequisites": [
+      "Binary Trees",
+      "Recursion",
+      "Pointers and Linked Structures",
+      "Big-O Notation"
+    ]
+  },
+  "misconceptions": [
+    "A binary tree is a binary search tree as long as every parent is greater than its immediate left child and smaller than its immediate right child.",
+    "Binary search tree search operations always run in logarithmic time.",
+    "Deleting a node with two children requires deleting the whole subtree rooted at that node.",
+    "Binary search trees can never store duplicate keys under any strategy."
+  ],
+  "rubric": [
+    {
+      "text": "Defines a binary search tree as a node-based binary tree data structure.",
+      "weight": 3
+    },
+    {
+      "text": "Clarifies that the ordering property must hold for all descendants within a subtree rather than just immediate children.",
+      "weight": 3
+    },
+    {
+      "text": "Explains that an in-order traversal visits nodes in ascending sorted order.",
+      "weight": 2
+    },
+    {
+      "text": "States that search operations have an average time complexity of O(log n).",
+      "weight": 2
+    },
+    {
+      "text": "States that search operations degrade to a worst-case time complexity of O(n) in unbalanced trees.",
+      "weight": 2
+    },
+    {
+      "text": "Explains that deleting a node with two children uses its in-order successor as a replacement.",
+      "weight": 2
+    },
+    {
+      "text": "Explains that duplicate values can be managed by adding a counter attribute to each node.",
+      "weight": 1
+    }
+  ]
+}

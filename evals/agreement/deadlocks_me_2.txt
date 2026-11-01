@@ -1,0 +1,1 @@
+Deadlocks require four conditions: mutual exclusion, hold and wait, no preemption, and circular wait. If circular wait is broken by ordering resource acquisition, a deadlock cannot occur under any circumstances. However, even when circular wait is eliminated, processes can still enter a circular deadlock if hold and wait remains active.

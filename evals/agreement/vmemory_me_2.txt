@@ -1,0 +1,1 @@
+Virtual memory uses paging to split memory into fixed-size chunks called pages, which map to physical memory frames. Page tables store these mappings, and the MMU translates virtual addresses to physical ones on every memory access.

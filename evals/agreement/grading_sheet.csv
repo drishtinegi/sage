@@ -1,0 +1,158 @@
+file,topic,source,item,weight,item_text,human_status
+deadlocks_friend_1.txt,deadlocks,friend,1,3,Defines a deadlock as a state where a set of processes are permanently blocked waiting for resources held by each other.,covered
+deadlocks_friend_1.txt,deadlocks,friend,2,2,Distinguishes deadlock from starvation by stating that starved processes are eligible to run.,missing
+deadlocks_friend_1.txt,deadlocks,friend,3,3,Identifies mutual exclusion as a necessary condition for deadlock.,covered
+deadlocks_friend_1.txt,deadlocks,friend,4,3,Identifies the hold-and-wait condition as a necessary condition for deadlock.,covered
+deadlocks_friend_1.txt,deadlocks,friend,5,3,Identifies non-preemption as a necessary condition for deadlock.,covered
+deadlocks_friend_1.txt,deadlocks,friend,6,3,Identifies circular wait as a necessary condition for deadlock.,covered
+deadlocks_friend_1.txt,deadlocks,friend,7,2,States that a cycle in a resource allocation graph guarantees deadlock only for single-instance resources.,missing
+deadlocks_friend_1.txt,deadlocks,friend,8,2,States that deadlock avoidance requires processes to declare maximum resource demands in advance.,missing
+vmemory_friend_2.txt,vmemory,friend,1,3,Explains that virtual memory provides an abstraction of a separate address space for each process.,covered
+vmemory_friend_2.txt,vmemory,friend,2,3,States that virtual memory uses secondary storage to simulate extra memory capacity.,covered
+vmemory_friend_2.txt,vmemory,friend,3,3,States that virtual memory isolates process memory spaces from one another.,missing
+vmemory_friend_2.txt,vmemory,friend,4,3,States that the memory management unit performs virtual address translation.,missing
+vmemory_friend_2.txt,vmemory,friend,5,2,Defines a page as a fixed-size block of virtual memory.,partial
+vmemory_friend_2.txt,vmemory,friend,6,2,Defines a frame as a fixed-size block of physical memory.,missing
+vmemory_friend_2.txt,vmemory,friend,7,2,Explains that page tables store mappings from virtual pages to physical frames.,covered
+vmemory_friend_2.txt,vmemory,friend,8,3,Defines a page fault as a routine interrupt triggered by a missing page.,covered
+vmemory_friend_2.txt,vmemory,friend,9,2,Explains that missing pages must be fetched into RAM before CPU execution.,covered
+vmemory_friend_2.txt,vmemory,friend,10,1,States that the translation lookaside buffer caches address translations to speed up lookups.,missing
+bst_friend_3.txt,bst,friend,1,3,Defines a binary search tree as a node-based binary tree data structure.,covered
+bst_friend_3.txt,bst,friend,2,3,Clarifies that the ordering property must hold for all descendants within a subtree rather than just immediate children.,wrong
+bst_friend_3.txt,bst,friend,3,2,Explains that an in-order traversal visits nodes in ascending sorted order.,missing
+bst_friend_3.txt,bst,friend,4,2,States that search operations have an average time complexity of O(log n).,covered
+bst_friend_3.txt,bst,friend,5,2,States that search operations degrade to a worst-case time complexity of O(n) in unbalanced trees.,covered
+bst_friend_3.txt,bst,friend,6,2,Explains that deleting a node with two children uses its in-order successor as a replacement.,missing
+bst_friend_3.txt,bst,friend,7,1,Explains that duplicate values can be managed by adding a counter attribute to each node.,missing
+rest_friend_4.txt,rest,friend,1,3,Clarifies that REST is an architectural style rather than a specific protocol.,covered
+rest_friend_4.txt,rest,friend,2,3,Explains that resources are identified using unique URIs.,partial
+rest_friend_4.txt,rest,friend,3,2,States that data payloads can use multiple formats such as XML or plain text.,missing
+rest_friend_4.txt,rest,friend,4,3,Explains that statelessness requires every request to contain all necessary processing context.,covered
+rest_friend_4.txt,rest,friend,5,2,Clarifies that servers do not store client session state between requests.,covered
+rest_friend_4.txt,rest,friend,6,3,States that HTTP verbs define standard actions on resources.,covered
+rest_friend_4.txt,rest,friend,7,2,Explains that POST operations are non-idempotent because repeated identical requests alter state repeatedly.,missing
+rest_friend_4.txt,rest,friend,8,1,States that responses should explicitly indicate whether data is cacheable.,missing
+gc_friend_5.txt,gc,friend,1,3,States that garbage collection automatically reclaims heap memory occupied by unreachable objects.,covered
+gc_friend_5.txt,gc,friend,2,3,Identifies heap memory as the specific region managed by garbage collection.,covered
+gc_friend_5.txt,gc,friend,3,3,Defines object reachability using reference paths from root sets.,partial
+gc_friend_5.txt,gc,friend,4,2,Clarifies that garbage collection does not prevent memory leaks caused by lingering references to unused objects.,missing
+gc_friend_5.txt,gc,friend,5,2,Explains that garbage collection execution timing is non-deterministic.,missing
+gc_friend_5.txt,gc,friend,6,2,Describes the marking phase of mark-and-sweep garbage collection algorithms.,covered
+gc_friend_5.txt,gc,friend,7,2,Explains the weak generational hypothesis used in generational collectors.,missing
+gc_friend_5.txt,gc,friend,8,1,Identifies stop-the-world pauses as a performance overhead of garbage collection.,missing
+indexing_friend_6.txt,indexing,friend,1,3,Defines a database index as a data structure optimizing search speed.,covered
+indexing_friend_6.txt,indexing,friend,2,3,Explains that index entries store pointers to table rows instead of duplicating full data records.,missing
+indexing_friend_6.txt,indexing,friend,3,3,Identifies B-plus trees as the primary underlying data structure for relational database indexes.,covered
+indexing_friend_6.txt,indexing,friend,4,3,Explains that write operations experience performance overhead due to required index updates.,covered
+indexing_friend_6.txt,indexing,friend,5,2,States that a clustered index determines the physical order of data rows on disk.,missing
+indexing_friend_6.txt,indexing,friend,6,2,States that a database table can possess only one clustered index.,missing
+indexing_friend_6.txt,indexing,friend,7,1,Explains that database developers must manually define indexes for specific query patterns.,missing
+git_friend_7.txt,git,friend,1,3,Explains that Git is a distributed system where each client maintains a complete local history.,covered
+git_friend_7.txt,git,friend,2,2,Explains that Git is a version control tool distinct from hosting platforms such as GitHub.,missing
+git_friend_7.txt,git,friend,3,3,Explains that the staging area holds changes explicitly selected for the next commit.,missing
+git_friend_7.txt,git,friend,4,2,Explains that Git models project history using complete snapshots instead of line-by-line diffs.,covered
+git_friend_7.txt,git,friend,5,2,Explains that each commit is identified by a unique cryptographic hash.,missing
+git_friend_7.txt,git,friend,6,3,Explains that a branch functions as a lightweight movable pointer to a specific commit.,covered
+git_friend_7.txt,git,friend,7,3,Explains that committing saves changes locally without transmitting them to a remote server.,covered
+git_friend_7.txt,git,friend,8,2,Explains that merge conflicts arise when different branches modify the same lines of a file.,covered
+async_friend_8.txt,async,friend,1,3,Defines asynchronous programming as initiating a task without blocking main execution.,covered
+async_friend_8.txt,async,friend,2,3,Explains that concurrency can occur on a single CPU core using non-blocking operations.,partial
+async_friend_8.txt,async,friend,3,3,Identifies input-output tasks as the main target for asynchronous execution.,covered
+async_friend_8.txt,async,friend,4,2,States that an event loop processes callbacks sequentially from a queue.,missing
+async_friend_8.txt,async,friend,5,2,Clarifies that async syntax returns unresolved promise objects.,missing
+async_friend_8.txt,async,friend,6,1,Notes that task scheduling overhead can reduce speed for short calculations.,missing
+deadlocks_friend_9.txt,deadlocks,friend,1,3,Defines a deadlock as a state where a set of processes are permanently blocked waiting for resources held by each other.,covered
+deadlocks_friend_9.txt,deadlocks,friend,2,2,Distinguishes deadlock from starvation by stating that starved processes are eligible to run.,missing
+deadlocks_friend_9.txt,deadlocks,friend,3,3,Identifies mutual exclusion as a necessary condition for deadlock.,partial
+deadlocks_friend_9.txt,deadlocks,friend,4,3,Identifies the hold-and-wait condition as a necessary condition for deadlock.,covered
+deadlocks_friend_9.txt,deadlocks,friend,5,3,Identifies non-preemption as a necessary condition for deadlock.,missing
+deadlocks_friend_9.txt,deadlocks,friend,6,3,Identifies circular wait as a necessary condition for deadlock.,covered
+deadlocks_friend_9.txt,deadlocks,friend,7,2,States that a cycle in a resource allocation graph guarantees deadlock only for single-instance resources.,missing
+deadlocks_friend_9.txt,deadlocks,friend,8,2,States that deadlock avoidance requires processes to declare maximum resource demands in advance.,missing
+vmemory_friend_10.txt,vmemory,friend,1,3,Explains that virtual memory provides an abstraction of a separate address space for each process.,covered
+vmemory_friend_10.txt,vmemory,friend,2,3,States that virtual memory uses secondary storage to simulate extra memory capacity.,missing
+vmemory_friend_10.txt,vmemory,friend,3,3,States that virtual memory isolates process memory spaces from one another.,missing
+vmemory_friend_10.txt,vmemory,friend,4,3,States that the memory management unit performs virtual address translation.,partial
+vmemory_friend_10.txt,vmemory,friend,5,2,Defines a page as a fixed-size block of virtual memory.,covered
+vmemory_friend_10.txt,vmemory,friend,6,2,Defines a frame as a fixed-size block of physical memory.,covered
+vmemory_friend_10.txt,vmemory,friend,7,2,Explains that page tables store mappings from virtual pages to physical frames.,covered
+vmemory_friend_10.txt,vmemory,friend,8,3,Defines a page fault as a routine interrupt triggered by a missing page.,missing
+vmemory_friend_10.txt,vmemory,friend,9,2,Explains that missing pages must be fetched into RAM before CPU execution.,partial
+vmemory_friend_10.txt,vmemory,friend,10,1,States that the translation lookaside buffer caches address translations to speed up lookups.,missing
+bst_friend_11.txt,bst,friend,1,3,Defines a binary search tree as a node-based binary tree data structure.,covered
+bst_friend_11.txt,bst,friend,2,3,Clarifies that the ordering property must hold for all descendants within a subtree rather than just immediate children.,partial
+bst_friend_11.txt,bst,friend,3,2,Explains that an in-order traversal visits nodes in ascending sorted order.,covered
+bst_friend_11.txt,bst,friend,4,2,States that search operations have an average time complexity of O(log n).,partial
+bst_friend_11.txt,bst,friend,5,2,States that search operations degrade to a worst-case time complexity of O(n) in unbalanced trees.,missing
+bst_friend_11.txt,bst,friend,6,2,Explains that deleting a node with two children uses its in-order successor as a replacement.,missing
+bst_friend_11.txt,bst,friend,7,1,Explains that duplicate values can be managed by adding a counter attribute to each node.,missing
+rest_friend_12.txt,rest,friend,1,3,Clarifies that REST is an architectural style rather than a specific protocol.,partial
+rest_friend_12.txt,rest,friend,2,3,Explains that resources are identified using unique URIs.,missing
+rest_friend_12.txt,rest,friend,3,2,States that data payloads can use multiple formats such as XML or plain text.,partial
+rest_friend_12.txt,rest,friend,4,3,Explains that statelessness requires every request to contain all necessary processing context.,missing
+rest_friend_12.txt,rest,friend,5,2,Clarifies that servers do not store client session state between requests.,missing
+rest_friend_12.txt,rest,friend,6,3,States that HTTP verbs define standard actions on resources.,covered
+rest_friend_12.txt,rest,friend,7,2,Explains that POST operations are non-idempotent because repeated identical requests alter state repeatedly.,missing
+rest_friend_12.txt,rest,friend,8,1,States that responses should explicitly indicate whether data is cacheable.,missing
+gc_me_1.txt,gc,me,1,3,States that garbage collection automatically reclaims heap memory occupied by unreachable objects.,covered
+gc_me_1.txt,gc,me,2,3,Identifies heap memory as the specific region managed by garbage collection.,covered
+gc_me_1.txt,gc,me,3,3,Defines object reachability using reference paths from root sets.,covered
+gc_me_1.txt,gc,me,4,2,Clarifies that garbage collection does not prevent memory leaks caused by lingering references to unused objects.,missing
+gc_me_1.txt,gc,me,5,2,Explains that garbage collection execution timing is non-deterministic.,missing
+gc_me_1.txt,gc,me,6,2,Describes the marking phase of mark-and-sweep garbage collection algorithms.,covered
+gc_me_1.txt,gc,me,7,2,Explains the weak generational hypothesis used in generational collectors.,covered
+gc_me_1.txt,gc,me,8,1,Identifies stop-the-world pauses as a performance overhead of garbage collection.,partial
+indexing_me_1.txt,indexing,me,1,3,Defines a database index as a data structure optimizing search speed.,covered
+indexing_me_1.txt,indexing,me,2,3,Explains that index entries store pointers to table rows instead of duplicating full data records.,missing
+indexing_me_1.txt,indexing,me,3,3,Identifies B-plus trees as the primary underlying data structure for relational database indexes.,missing
+indexing_me_1.txt,indexing,me,4,3,Explains that write operations experience performance overhead due to required index updates.,missing
+indexing_me_1.txt,indexing,me,5,2,States that a clustered index determines the physical order of data rows on disk.,missing
+indexing_me_1.txt,indexing,me,6,2,States that a database table can possess only one clustered index.,missing
+indexing_me_1.txt,indexing,me,7,1,Explains that database developers must manually define indexes for specific query patterns.,partial
+git_me_1.txt,git,me,1,3,Explains that Git is a distributed system where each client maintains a complete local history.,missing
+git_me_1.txt,git,me,2,2,Explains that Git is a version control tool distinct from hosting platforms such as GitHub.,missing
+git_me_1.txt,git,me,3,3,Explains that the staging area holds changes explicitly selected for the next commit.,missing
+git_me_1.txt,git,me,4,2,Explains that Git models project history using complete snapshots instead of line-by-line diffs.,wrong
+git_me_1.txt,git,me,5,2,Explains that each commit is identified by a unique cryptographic hash.,missing
+git_me_1.txt,git,me,6,3,Explains that a branch functions as a lightweight movable pointer to a specific commit.,covered
+git_me_1.txt,git,me,7,3,Explains that committing saves changes locally without transmitting them to a remote server.,partial
+git_me_1.txt,git,me,8,2,Explains that merge conflicts arise when different branches modify the same lines of a file.,missing
+async_me_1.txt,async,me,1,3,Defines asynchronous programming as initiating a task without blocking main execution.,covered
+async_me_1.txt,async,me,2,3,Explains that concurrency can occur on a single CPU core using non-blocking operations.,covered
+async_me_1.txt,async,me,3,3,Identifies input-output tasks as the main target for asynchronous execution.,covered
+async_me_1.txt,async,me,4,2,States that an event loop processes callbacks sequentially from a queue.,covered
+async_me_1.txt,async,me,5,2,Clarifies that async syntax returns unresolved promise objects.,missing
+async_me_1.txt,async,me,6,1,Notes that task scheduling overhead can reduce speed for short calculations.,missing
+deadlocks_me_2.txt,deadlocks,me,1,3,Defines a deadlock as a state where a set of processes are permanently blocked waiting for resources held by each other.,missing
+deadlocks_me_2.txt,deadlocks,me,2,2,Distinguishes deadlock from starvation by stating that starved processes are eligible to run.,missing
+deadlocks_me_2.txt,deadlocks,me,3,3,Identifies mutual exclusion as a necessary condition for deadlock.,covered
+deadlocks_me_2.txt,deadlocks,me,4,3,Identifies the hold-and-wait condition as a necessary condition for deadlock.,covered
+deadlocks_me_2.txt,deadlocks,me,5,3,Identifies non-preemption as a necessary condition for deadlock.,covered
+deadlocks_me_2.txt,deadlocks,me,6,3,Identifies circular wait as a necessary condition for deadlock.,partial
+deadlocks_me_2.txt,deadlocks,me,7,2,States that a cycle in a resource allocation graph guarantees deadlock only for single-instance resources.,missing
+deadlocks_me_2.txt,deadlocks,me,8,2,States that deadlock avoidance requires processes to declare maximum resource demands in advance.,missing
+vmemory_me_2.txt,vmemory,me,1,3,Explains that virtual memory provides an abstraction of a separate address space for each process.,partial
+vmemory_me_2.txt,vmemory,me,2,3,States that virtual memory uses secondary storage to simulate extra memory capacity.,missing
+vmemory_me_2.txt,vmemory,me,3,3,States that virtual memory isolates process memory spaces from one another.,missing
+vmemory_me_2.txt,vmemory,me,4,3,States that the memory management unit performs virtual address translation.,covered
+vmemory_me_2.txt,vmemory,me,5,2,Defines a page as a fixed-size block of virtual memory.,covered
+vmemory_me_2.txt,vmemory,me,6,2,Defines a frame as a fixed-size block of physical memory.,covered
+vmemory_me_2.txt,vmemory,me,7,2,Explains that page tables store mappings from virtual pages to physical frames.,covered
+vmemory_me_2.txt,vmemory,me,8,3,Defines a page fault as a routine interrupt triggered by a missing page.,missing
+vmemory_me_2.txt,vmemory,me,9,2,Explains that missing pages must be fetched into RAM before CPU execution.,missing
+vmemory_me_2.txt,vmemory,me,10,1,States that the translation lookaside buffer caches address translations to speed up lookups.,missing
+bst_me_2.txt,bst,me,1,3,Defines a binary search tree as a node-based binary tree data structure.,covered
+bst_me_2.txt,bst,me,2,3,Clarifies that the ordering property must hold for all descendants within a subtree rather than just immediate children.,partial
+bst_me_2.txt,bst,me,3,2,Explains that an in-order traversal visits nodes in ascending sorted order.,missing
+bst_me_2.txt,bst,me,4,2,States that search operations have an average time complexity of O(log n).,covered
+bst_me_2.txt,bst,me,5,2,States that search operations degrade to a worst-case time complexity of O(n) in unbalanced trees.,covered
+bst_me_2.txt,bst,me,6,2,Explains that deleting a node with two children uses its in-order successor as a replacement.,missing
+bst_me_2.txt,bst,me,7,1,Explains that duplicate values can be managed by adding a counter attribute to each node.,missing
+rest_me_2.txt,rest,me,1,3,Clarifies that REST is an architectural style rather than a specific protocol.,covered
+rest_me_2.txt,rest,me,2,3,Explains that resources are identified using unique URIs.,missing
+rest_me_2.txt,rest,me,3,2,States that data payloads can use multiple formats such as XML or plain text.,missing
+rest_me_2.txt,rest,me,4,3,Explains that statelessness requires every request to contain all necessary processing context.,covered
+rest_me_2.txt,rest,me,5,2,Clarifies that servers do not store client session state between requests.,partial
+rest_me_2.txt,rest,me,6,3,States that HTTP verbs define standard actions on resources.,missing
+rest_me_2.txt,rest,me,7,2,Explains that POST operations are non-idempotent because repeated identical requests alter state repeatedly.,missing
+rest_me_2.txt,rest,me,8,1,States that responses should explicitly indicate whether data is cacheable.,missing

@@ -1,0 +1,55 @@
+{
+  "items": [
+    {
+      "item": 1,
+      "status": "covered",
+      "evidence": "If one task needs something that another task is currently holding, and that second task is also waiting on the first one, nothing moves.",
+      "note": "The student defines deadlock as tasks stuck waiting on resources held by each other."
+    },
+    {
+      "item": 2,
+      "status": "missing",
+      "evidence": "",
+      "note": "The student does not mention starvation."
+    },
+    {
+      "item": 3,
+      "status": "missing",
+      "evidence": "",
+      "note": "The student does not mention mutual exclusion."
+    },
+    {
+      "item": 4,
+      "status": "missing",
+      "evidence": "",
+      "note": "The student does not mention the hold-and-wait condition."
+    },
+    {
+      "item": 5,
+      "status": "missing",
+      "evidence": "",
+      "note": "The student does not mention non-preemption."
+    },
+    {
+      "item": 6,
+      "status": "missing",
+      "evidence": "",
+      "note": "The student does not mention circular wait."
+    },
+    {
+      "item": 7,
+      "status": "missing",
+      "evidence": "",
+      "note": "The student does not discuss resource allocation graphs."
+    },
+    {
+      "item": 8,
+      "status": "missing",
+      "evidence": "",
+      "note": "The student does not discuss deadlock avoidance."
+    }
+  ],
+  "target_item": 3,
+  "target_reason": "Identifying necessary conditions is crucial for understanding what causes the system to freeze.",
+  "target_focus": "what must be true about how tasks share things"
+}

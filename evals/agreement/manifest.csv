@@ -1,0 +1,21 @@
+file,topic,source,intended_quality
+deadlocks_friend_1.txt,deadlocks,friend,strong
+vmemory_friend_2.txt,vmemory,friend,partial
+bst_friend_3.txt,bst,friend,messy
+rest_friend_4.txt,rest,friend,strong
+gc_friend_5.txt,gc,friend,wrong claim
+indexing_friend_6.txt,indexing,friend,partial
+git_friend_7.txt,git,friend,strong
+async_friend_8.txt,async,friend,partial
+deadlocks_friend_9.txt,deadlocks,friend,vague
+vmemory_friend_10.txt,vmemory,friend,contradictory
+bst_friend_11.txt,bst,friend,messy
+rest_friend_12.txt,rest,friend,partial
+gc_me_1.txt,gc,me,strong
+indexing_me_1.txt,indexing,me,vague
+git_me_1.txt,git,me,wrong claim
+async_me_1.txt,async,me,partial
+deadlocks_me_2.txt,deadlocks,me,contradictory
+vmemory_me_2.txt,vmemory,me,partial
+bst_me_2.txt,bst,me,messy
+rest_me_2.txt,rest,me,contradictory

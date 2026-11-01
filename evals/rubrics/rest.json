@@ -1,0 +1,57 @@
+{
+  "title": "REST APIs Explanation Rubric",
+  "concept_map": {
+    "key_ideas": [
+      "Client-Server Architecture",
+      "Statelessness",
+      "Resource Identification via URIs",
+      "Standard HTTP Verbs",
+      "Resource Representation Formats"
+    ],
+    "prerequisites": [
+      "HTTP Protocol Fundamentals",
+      "Client-Server Model",
+      "Basic Networking Concepts"
+    ]
+  },
+  "misconceptions": [
+    "REST requires using JSON for data payloads.",
+    "REST and HTTP are the exact same thing.",
+    "RESTful servers store client state between requests in session memory.",
+    "POST operations are idempotent."
+  ],
+  "rubric": [
+    {
+      "text": "Clarifies that REST is an architectural style rather than a specific protocol.",
+      "weight": 3
+    },
+    {
+      "text": "Explains that resources are identified using unique URIs.",
+      "weight": 3
+    },
+    {
+      "text": "States that data payloads can use multiple formats such as XML or plain text.",
+      "weight": 2
+    },
+    {
+      "text": "Explains that statelessness requires every request to contain all necessary processing context.",
+      "weight": 3
+    },
+    {
+      "text": "Clarifies that servers do not store client session state between requests.",
+      "weight": 2
+    },
+    {
+      "text": "States that HTTP verbs define standard actions on resources.",
+      "weight": 3
+    },
+    {
+      "text": "Explains that POST operations are non-idempotent because repeated identical requests alter state repeatedly.",
+      "weight": 2
+    },
+    {
+      "text": "States that responses should explicitly indicate whether data is cacheable.",
+      "weight": 1
+    }
+  ]
+}

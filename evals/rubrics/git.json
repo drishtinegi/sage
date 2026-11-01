@@ -1,0 +1,60 @@
+{
+  "title": "Git Version Control",
+  "concept_map": {
+    "key_ideas": [
+      "Distributed Version Control",
+      "Working Tree, Staging Area, and Repository",
+      "Snapshots",
+      "Cryptographic Hashes (Commit IDs)",
+      "Branches as Pointers",
+      "Remote Synchronization",
+      "Merge Conflicts"
+    ],
+    "prerequisites": [
+      "Basic terminal and command-line interface usage",
+      "Hierarchical file systems and directories",
+      "Basic text editing"
+    ]
+  },
+  "misconceptions": [
+    "Git and GitHub are the same entity.",
+    "Git stores project history as incremental file diffs rather than snapshots.",
+    "Creating a commit automatically uploads changes to a remote repository.",
+    "A branch creates a duplicate physical copy of all project files on disk.",
+    "Creating commits in Git requires an active internet connection."
+  ],
+  "rubric": [
+    {
+      "text": "Explains that Git is a distributed system where each client maintains a complete local history.",
+      "weight": 3
+    },
+    {
+      "text": "Explains that Git is a version control tool distinct from hosting platforms such as GitHub.",
+      "weight": 2
+    },
+    {
+      "text": "Explains that the staging area holds changes explicitly selected for the next commit.",
+      "weight": 3
+    },
+    {
+      "text": "Explains that Git models project history using complete snapshots instead of line-by-line diffs.",
+      "weight": 2
+    },
+    {
+      "text": "Explains that each commit is identified by a unique cryptographic hash.",
+      "weight": 2
+    },
+    {
+      "text": "Explains that a branch functions as a lightweight movable pointer to a specific commit.",
+      "weight": 3
+    },
+    {
+      "text": "Explains that committing saves changes locally without transmitting them to a remote server.",
+      "weight": 3
+    },
+    {
+      "text": "Explains that merge conflicts arise when different branches modify the same lines of a file.",
+      "weight": 2
+    }
+  ]
+}

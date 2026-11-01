@@ -1,0 +1,49 @@
+{
+  "items": [
+    {
+      "item": 1,
+      "status": "covered",
+      "evidence": "binary search trees are trees where every node has two kids left and right",
+      "note": "The student correctly identifies the tree as a node-based binary structure."
+    },
+    {
+      "item": 2,
+      "status": "wrong",
+      "evidence": "The left kid is smaller than the parent node and the right kid is bigger.",
+      "note": "The student falls into the misconception that ordering only applies to immediate children rather than all descendants."
+    },
+    {
+      "item": 3,
+      "status": "missing",
+      "evidence": "",
+      "note": "The student did not explain in-order traversal or sorted order."
+    },
+    {
+      "item": 4,
+      "status": "covered",
+      "evidence": "search is super fast like O(log n) usually",
+      "note": "The student correctly states the average time complexity for search operations."
+    },
+    {
+      "item": 5,
+      "status": "covered",
+      "evidence": "unless the tree gets super tall and unbalanced like a list then search becomes O(n)",
+      "note": "The student correctly explains the worst-case time complexity in unbalanced trees."
+    },
+    {
+      "item": 6,
+      "status": "missing",
+      "evidence": "",
+      "note": "The student did not mention deleting nodes or using in-order successors."
+    },
+    {
+      "item": 7,
+      "status": "missing",
+      "evidence": "",
+      "note": "The student did not mention duplicate values or a counter attribute."
+    }
+  ],
+  "target_item": 2,
+  "target_reason": "Understanding that ordering applies to all descendants in a subtree prevents structural violations across deeper levels.",
+  "target_focus": "how the rules apply further down than just the immediate children"
+}

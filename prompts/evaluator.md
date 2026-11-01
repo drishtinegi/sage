@@ -29,8 +29,9 @@ Rules:
 - For "missing", "evidence" must be an empty string.
 - "note" is one short sentence explaining the status. Do not write the correct answer
   in the note.
-- Do not be generous: a term that is only named (for example "stack") without
-  explaining the idea is "partial" at best.
+- Do not be overly strict on terminology: if a student clearly explains the concept or mechanism using everyday wording or an alternative phrase (e.g. describing circular wait without using the phrase 'circular wait'), assign "covered" or "partial" rather than "missing".
+- Do not over-use "wrong": assign "wrong" ONLY when the student explicitly makes a false assertion or holds a stated misconception. If a student merely omits detail or gives a high-level generalization, it is "missing" or "partial".
+- Contradiction Rule: If the student states something that contradicts the idea anywhere in their explanation—even if they also state it correctly elsewhere—the item is at best "partial". Quote the contradicting words in "evidence".
 - Choose "target_item": the uncovered item with the highest weight. Among equal
   weights, prefer "wrong" over "missing" over "partial". Among those still tied,
   choose the lower-numbered (more foundational) item. If every item is "covered",

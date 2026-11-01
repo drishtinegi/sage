@@ -1,0 +1,1 @@
+REST APIs use standard web protocols to transfer data between client and server. Client sends an HTTP request like GET or POST with headers and maybe a JSON body, server returns a response code like 200 OK or 404 Not Found along with data. It keeps backend logic separated from frontend UI.

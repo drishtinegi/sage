@@ -1,0 +1,53 @@
+{
+  "title": "Database Indexing",
+  "concept_map": {
+    "key_ideas": [
+      "Search optimization",
+      "B+ Trees",
+      "Clustered versus non-clustered indexes",
+      "Write overhead"
+    ],
+    "prerequisites": [
+      "Relational database concepts",
+      "Table structures",
+      "Binary search",
+      "Disk storage basics"
+    ]
+  },
+  "misconceptions": [
+    "Indexing speeds up all database operations including writes.",
+    "A table can have multiple clustered indexes.",
+    "Indexes store a complete duplicate copy of the entire table.",
+    "Database engines automatically create optimal indexes for any query."
+  ],
+  "rubric": [
+    {
+      "text": "Defines a database index as a data structure optimizing search speed.",
+      "weight": 3
+    },
+    {
+      "text": "Explains that index entries store pointers to table rows instead of duplicating full data records.",
+      "weight": 3
+    },
+    {
+      "text": "Identifies B-plus trees as the primary underlying data structure for relational database indexes.",
+      "weight": 3
+    },
+    {
+      "text": "Explains that write operations experience performance overhead due to required index updates.",
+      "weight": 3
+    },
+    {
+      "text": "States that a clustered index determines the physical order of data rows on disk.",
+      "weight": 2
+    },
+    {
+      "text": "States that a database table can possess only one clustered index.",
+      "weight": 2
+    },
+    {
+      "text": "Explains that database developers must manually define indexes for specific query patterns.",
+      "weight": 1
+    }
+  ]
+}

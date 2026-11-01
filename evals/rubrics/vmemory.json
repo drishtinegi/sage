@@ -1,0 +1,67 @@
+{
+  "title": "Virtual Memory Concepts and Architecture",
+  "concept_map": {
+    "key_ideas": [
+      "Virtual address spaces",
+      "Paging and frames",
+      "Address translation via MMU",
+      "Page tables",
+      "Page faults",
+      "Translation Lookaside Buffer (TLB)"
+    ],
+    "prerequisites": [
+      "Physical RAM organization",
+      "CPU instruction execution cycle",
+      "Secondary storage basics",
+      "Interrupt handling"
+    ]
+  },
+  "misconceptions": [
+    "Virtual memory physically increases the amount of hardware RAM installed on the motherboard.",
+    "Virtual memory allows a process to access the private memory of another process directly.",
+    "A page fault is a hardware crash that stops system execution.",
+    "The CPU can directly execute instructions located on secondary storage without loading them to RAM first."
+  ],
+  "rubric": [
+    {
+      "text": "Explains that virtual memory provides an abstraction of a separate address space for each process.",
+      "weight": 3
+    },
+    {
+      "text": "States that virtual memory uses secondary storage to simulate extra memory capacity.",
+      "weight": 3
+    },
+    {
+      "text": "States that virtual memory isolates process memory spaces from one another.",
+      "weight": 3
+    },
+    {
+      "text": "States that the memory management unit performs virtual address translation.",
+      "weight": 3
+    },
+    {
+      "text": "Defines a page as a fixed-size block of virtual memory.",
+      "weight": 2
+    },
+    {
+      "text": "Defines a frame as a fixed-size block of physical memory.",
+      "weight": 2
+    },
+    {
+      "text": "Explains that page tables store mappings from virtual pages to physical frames.",
+      "weight": 2
+    },
+    {
+      "text": "Defines a page fault as a routine interrupt triggered by a missing page.",
+      "weight": 3
+    },
+    {
+      "text": "Explains that missing pages must be fetched into RAM before CPU execution.",
+      "weight": 2
+    },
+    {
+      "text": "States that the translation lookaside buffer caches address translations to speed up lookups.",
+      "weight": 1
+    }
+  ]
+}

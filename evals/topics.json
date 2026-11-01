@@ -3,5 +3,13 @@
     {"id": "pointers", "title": "Pointers in C"},
     {"id": "scheduling", "title": "Process scheduling"},
     {"id": "normalization", "title": "Database normalization"},
-    {"id": "tcp", "title": "TCP three-way handshake"}
+    {"id": "tcp", "title": "TCP three-way handshake"},
+    {"id": "deadlocks", "title": "Deadlocks in operating systems"},
+    {"id": "vmemory", "title": "Virtual memory"},
+    {"id": "bst", "title": "Binary search trees"},
+    {"id": "rest", "title": "REST APIs"},
+    {"id": "gc", "title": "Garbage collection"},
+    {"id": "indexing", "title": "Database indexing"},
+    {"id": "git", "title": "Git version control"},
+    {"id": "async", "title": "Asynchronous programming"}
   ]

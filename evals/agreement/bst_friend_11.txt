@@ -1,0 +1,1 @@
+So a binary search tree is just a binary tree that keeps order. The root has two branches. Everything lower goes to the left and everything higher goes to the right side. You search by checking if your target is smaller or bigger than current node and going down that path. If you do an in-order traversal you get all elements in sorted order which is pretty cool.

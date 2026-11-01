@@ -1,0 +1,1 @@
+Asynchronous execution handles non-blocking I/O operations using an event loop or worker threads. Tasks are pushed to an event queue and executed when the main call stack is empty, allowing single-threaded environments like Node.js to handle thousands of concurrent connections.

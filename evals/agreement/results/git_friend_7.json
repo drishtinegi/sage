@@ -1,0 +1,55 @@
+{
+  "items": [
+    {
+      "item": 1,
+      "status": "covered",
+      "evidence": "every developer has a full copy of the repository history locally",
+      "note": "The student correctly explains that Git is distributed and each client keeps a local history."
+    },
+    {
+      "item": 2,
+      "status": "missing",
+      "evidence": "",
+      "note": "The student does not mention hosting platforms such as GitHub or how they differ from Git."
+    },
+    {
+      "item": 3,
+      "status": "missing",
+      "evidence": "",
+      "note": "The student never explains the staging area or how changes are selected for a commit."
+    },
+    {
+      "item": 4,
+      "status": "covered",
+      "evidence": "Changes are tracked in snapshots committed to the local repository history.",
+      "note": "The student explains that history is modeled using snapshots."
+    },
+    {
+      "item": 5,
+      "status": "missing",
+      "evidence": "",
+      "note": "The student does not mention cryptographic hashes for identifying commits."
+    },
+    {
+      "item": 6,
+      "status": "partial",
+      "evidence": "Branching allows developers to isolate feature development without affecting the main codebase.",
+      "note": "The student mentions branching and isolation, but does not describe it as a lightweight movable pointer to a specific commit."
+    },
+    {
+      "item": 7,
+      "status": "covered",
+      "evidence": "Changes are tracked in snapshots committed to the local repository history.",
+      "note": "The student implies committing saves changes locally without mentioning a remote server."
+    },
+    {
+      "item": 8,
+      "status": "covered",
+      "evidence": "If two changes overlap on the same line of code, Git flags a merge conflict",
+      "note": "The student correctly explains that merge conflicts occur when different branches modify the same lines."
+    }
+  ],
+  "target_item": 3,
+  "target_reason": "Understanding the staging area is critical for knowing how changes are prepared and selected before being saved.",
+  "target_focus": "how changes are chosen and held before being saved together"
+}

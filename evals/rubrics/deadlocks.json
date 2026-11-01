@@ -1,0 +1,59 @@
+{
+  "title": "Deadlocks in Operating Systems",
+  "concept_map": {
+    "key_ideas": [
+      "Coffman Conditions",
+      "Resource Allocation Graphs",
+      "Deadlock Prevention",
+      "Deadlock Avoidance",
+      "Banker's Algorithm",
+      "Deadlock Detection and Recovery"
+    ],
+    "prerequisites": [
+      "Process Management",
+      "Concurrency",
+      "Mutual Exclusion",
+      "System Resources"
+    ]
+  },
+  "misconceptions": [
+    "Deadlock and starvation are identical concepts.",
+    "A single process running alone can enter a deadlock state.",
+    "A cycle in a resource allocation graph always guarantees a deadlock is present.",
+    "Deadlock avoidance algorithms operate without needing prior knowledge of process resource demands."
+  ],
+  "rubric": [
+    {
+      "text": "Defines a deadlock as a state where a set of processes are permanently blocked waiting for resources held by each other.",
+      "weight": 3
+    },
+    {
+      "text": "Distinguishes deadlock from starvation by stating that starved processes are eligible to run.",
+      "weight": 2
+    },
+    {
+      "text": "Identifies mutual exclusion as a necessary condition for deadlock.",
+      "weight": 3
+    },
+    {
+      "text": "Identifies the hold-and-wait condition as a necessary condition for deadlock.",
+      "weight": 3
+    },
+    {
+      "text": "Identifies non-preemption as a necessary condition for deadlock.",
+      "weight": 3
+    },
+    {
+      "text": "Identifies circular wait as a necessary condition for deadlock.",
+      "weight": 3
+    },
+    {
+      "text": "States that a cycle in a resource allocation graph guarantees deadlock only for single-instance resources.",
+      "weight": 2
+    },
+    {
+      "text": "States that deadlock avoidance requires processes to declare maximum resource demands in advance.",
+      "weight": 2
+    }
+  ]
+}

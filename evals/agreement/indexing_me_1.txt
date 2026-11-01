@@ -1,0 +1,1 @@
+Indexing is a database feature that makes queries go faster. You add an index on a column you search often so the database doesn't have to look through everything. It takes up extra space on disk though.

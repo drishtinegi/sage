@@ -1,0 +1,55 @@
+{
+  "items": [
+    {
+      "item": 1,
+      "status": "missing",
+      "evidence": "",
+      "note": "The student did not mention that Git is a distributed system with local histories."
+    },
+    {
+      "item": 2,
+      "status": "missing",
+      "evidence": "",
+      "note": "The student did not mention hosting platforms like GitHub or distinguish them from Git."
+    },
+    {
+      "item": 3,
+      "status": "missing",
+      "evidence": "",
+      "note": "The student did not explain a staging area for selecting changes."
+    },
+    {
+      "item": 4,
+      "status": "wrong",
+      "evidence": "Git records a delta of only the lines changed in each file rather than storing full file blobs.",
+      "note": "The student explicitly claimed Git uses line-by-line deltas instead of snapshots."
+    },
+    {
+      "item": 5,
+      "status": "missing",
+      "evidence": "",
+      "note": "The student did not mention unique cryptographic hashes for commits."
+    },
+    {
+      "item": 6,
+      "status": "covered",
+      "evidence": "Branches are lightweight pointers to specific commits",
+      "note": "The student correctly explained that branches function as lightweight pointers to commits."
+    },
+    {
+      "item": 7,
+      "status": "missing",
+      "evidence": "",
+      "note": "The student did not mention that committing saves changes locally without transmitting to a server."
+    },
+    {
+      "item": 8,
+      "status": "missing",
+      "evidence": "",
+      "note": "The student did not explain how merge conflicts arise."
+    }
+  ],
+  "target_item": 4,
+  "target_reason": "Understanding how history is stored is foundational and the student currently has a wrong misconception about it.",
+  "target_focus": "how the tool actually saves each version of the files over time"
+}

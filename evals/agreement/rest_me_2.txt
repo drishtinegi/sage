@@ -1,0 +1,1 @@
+REST is an architectural style for stateless web services. A key REST constraint is statelessness, meaning the server stores zero user session context between requests, and every request must contain full authorization credentials. However, REST servers maintain active user session state in memory across requests to avoid re-authenticating the user.

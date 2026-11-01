@@ -1,0 +1,57 @@
+{
+  "title": "Garbage Collection in Computer Science",
+  "concept_map": {
+    "key_ideas": [
+      "Automatic memory management",
+      "Reachability analysis",
+      "Mark-and-sweep algorithm",
+      "Generational collection",
+      "Garbage collection overhead"
+    ],
+    "prerequisites": [
+      "Heap memory allocation",
+      "Pointer and reference semantics",
+      "Graph traversal concepts"
+    ]
+  },
+  "misconceptions": [
+    "Garbage collection completely eliminates memory leaks in a program.",
+    "Garbage collection runs at predictable fixed time intervals.",
+    "Garbage collection deallocates memory instantly as soon as an object becomes unreachable.",
+    "Manual memory management is always slower than automatic garbage collection."
+  ],
+  "rubric": [
+    {
+      "text": "States that garbage collection automatically reclaims heap memory occupied by unreachable objects.",
+      "weight": 3
+    },
+    {
+      "text": "Identifies heap memory as the specific region managed by garbage collection.",
+      "weight": 3
+    },
+    {
+      "text": "Defines object reachability using reference paths from root sets.",
+      "weight": 3
+    },
+    {
+      "text": "Clarifies that garbage collection does not prevent memory leaks caused by lingering references to unused objects.",
+      "weight": 2
+    },
+    {
+      "text": "Explains that garbage collection execution timing is non-deterministic.",
+      "weight": 2
+    },
+    {
+      "text": "Describes the marking phase of mark-and-sweep garbage collection algorithms.",
+      "weight": 2
+    },
+    {
+      "text": "Explains the weak generational hypothesis used in generational collectors.",
+      "weight": 2
+    },
+    {
+      "text": "Identifies stop-the-world pauses as a performance overhead of garbage collection.",
+      "weight": 1
+    }
+  ]
+}

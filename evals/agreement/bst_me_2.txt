@@ -1,0 +1,1 @@
+BSTs are tree data structures. Left node is smaller, right node is larger. Search insertion and deletion are logarithmic O(log n) time complexity on average, but degnerates to O(n) linear if tree becomes unbalanced like a linked list.

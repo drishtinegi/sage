@@ -1,0 +1,1 @@
+Git tracks changes using commit snapshots linked together in a Directed Acyclic Graph. When you commit, Git records a delta of only the lines changed in each file rather than storing full file blobs. Branches are lightweight pointers to specific commits, and HEAD points to the currently checked-out branch.
