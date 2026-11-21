@@ -4,52 +4,52 @@
       "item": 1,
       "status": "covered",
       "evidence": "A deadlock in operating systems happens when a set of processes are blocked because each process holds a resource and waits for another resource held by some other process.",
-      "note": "The student correctly defines deadlock as processes permanently blocked waiting on each other's resources."
+      "note": "The student correctly defines deadlock as processes permanently blocked waiting for each other's resources."
     },
     {
       "item": 2,
       "status": "missing",
       "evidence": "",
-      "note": "The student does not mention starvation at all."
+      "note": "The student never mentions starvation or compares it to deadlock."
     },
     {
       "item": 3,
       "status": "covered",
       "evidence": "Mutual exclusion means at least one resource is non-shareable.",
-      "note": "The student correctly identifies and explains the mutual exclusion condition."
+      "note": "The student identifies and briefly explains mutual exclusion as a necessary condition."
     },
     {
       "item": 4,
       "status": "covered",
       "evidence": "Hold and wait means a process holds one resource while waiting for another.",
-      "note": "The student correctly identifies and explains the hold-and-wait condition."
+      "note": "The student identifies and briefly explains the hold-and-wait condition."
     },
     {
       "item": 5,
       "status": "covered",
       "evidence": "No preemption means resources cannot be forcibly taken away.",
-      "note": "The student correctly identifies and explains the non-preemption condition."
+      "note": "The student identifies and briefly explains non-preemption."
     },
     {
       "item": 6,
       "status": "covered",
       "evidence": "Circular wait means process A waits for process B, which waits for process A.",
-      "note": "The student correctly identifies and explains the circular wait condition."
+      "note": "The student identifies and explains circular wait using an example."
     },
     {
       "item": 7,
       "status": "missing",
       "evidence": "",
-      "note": "The student does not discuss resource allocation graphs or single-instance resources."
+      "note": "The student does not mention resource allocation graphs or single-instance resources."
     },
     {
       "item": 8,
-      "status": "missing",
-      "evidence": "",
-      "note": "The student mentions avoidance algorithms by name but does not state that they require advancing maximum resource demands."
+      "status": "partial",
+      "evidence": "handle them using avoidance algorithms like Banker's Algorithm",
+      "note": "The student mentions avoidance algorithms by name but fails to state that processes must declare maximum resource demands in advance."
     }
   ],
   "target_item": 2,
-  "target_reason": "Distinguishing deadlock from starvation is a key conceptual distinction that the student completely left out.",
-  "target_focus": "how this situation differs from simply waiting a long time for a turn"
+  "target_reason": "Distinguishing deadlock from starvation clarifies how different blocking states behave in operating systems.",
+  "target_focus": "how waiting for a resource differs from just waiting for a turn"
 }

@@ -3,47 +3,47 @@
     {
       "item": 1,
       "status": "covered",
-      "evidence": "Instead of scanning every single row in a table to find a specific entry, the database looks up the indexed column in a B-Tree structure to jump straight to the data location.",
-      "note": "The student correctly defines an index as a data structure that speeds up searches."
+      "evidence": "Instead of scanning every single row in a table to find a specific entry, the database looks up the indexed column... to jump straight to the data location.",
+      "note": "The student correctly defined the database index as a data structure that optimizes search speed."
     },
     {
       "item": 2,
       "status": "covered",
-      "evidence": "jump straight to the data location",
-      "note": "The student explains that the index points to the data location rather than duplicating full data."
+      "evidence": "to jump straight to the data location",
+      "note": "The student explained that the index points directly to the data location rather than duplicating the full data records."
     },
     {
       "item": 3,
-      "status": "partial",
-      "evidence": "B-Tree structure",
-      "note": "The student mentions a B-Tree rather than specifically a B-plus tree."
+      "status": "covered",
+      "evidence": "in a B-Tree structure",
+      "note": "The student correctly identified B-Tree as the underlying data structure."
     },
     {
       "item": 4,
       "status": "covered",
-      "evidence": "it slightly slows down INSERT and UPDATE statements because the index must be recalculated every time data changes",
-      "note": "The student explains that write operations face overhead because indexes need updating."
+      "evidence": "it slightly slows down INSERT and UPDATE statements because the index must be recalculated every time data changes.",
+      "note": "The student correctly explained the performance overhead on write operations."
     },
     {
       "item": 5,
       "status": "missing",
       "evidence": "",
-      "note": "The student does not mention clustered indexes or physical data order."
+      "note": "The student did not mention clustered indexes or physical row ordering."
     },
     {
       "item": 6,
       "status": "missing",
       "evidence": "",
-      "note": "The student does not state the limit on clustered indexes per table."
+      "note": "The student did not mention limits on the number of clustered indexes per table."
     },
     {
       "item": 7,
       "status": "missing",
       "evidence": "",
-      "note": "The student does not mention that developers must manually define indexes for specific patterns."
+      "note": "The student did not explain how indexes are created or if they are manual versus automatic."
     }
   ],
-  "target_item": 3,
-  "target_reason": "Specifying the exact variant of tree structure is important for understanding relational database implementation details.",
-  "target_focus": "what specific kind of tree structure is used under the hood"
+  "target_item": 7,
+  "target_reason": "Understanding how indexes are created for specific queries is essential for practical database design.",
+  "target_focus": "how these structures are created for specific queries"
 }

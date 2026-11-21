@@ -1,0 +1,55 @@
+{
+  "items": [
+    {
+      "item": 1,
+      "status": "missing",
+      "evidence": "",
+      "note": "The student did not mention that REST is an architectural style."
+    },
+    {
+      "item": 2,
+      "status": "missing",
+      "evidence": "",
+      "note": "The student did not explain that resources are identified using unique URIs."
+    },
+    {
+      "item": 3,
+      "status": "wrong",
+      "evidence": "...maybe a JSON body...",
+      "note": "The student implies that data payloads use JSON, touching on a known misconception."
+    },
+    {
+      "item": 4,
+      "status": "missing",
+      "evidence": "",
+      "note": "The student did not explain that every request must contain all necessary processing context."
+    },
+    {
+      "item": 5,
+      "status": "missing",
+      "evidence": "",
+      "note": "The student did not state that servers do not store client session state."
+    },
+    {
+      "item": 6,
+      "status": "partial",
+      "evidence": "...HTTP request like GET or POST...",
+      "note": "The student mentions verbs but does not explain how they define standard actions on resources."
+    },
+    {
+      "item": 7,
+      "status": "missing",
+      "evidence": "",
+      "note": "The student did not explain why POST operations are non-idempotent."
+    },
+    {
+      "item": 8,
+      "status": "missing",
+      "evidence": "",
+      "note": "The student did not state that responses should indicate cacheability."
+    }
+  ],
+  "target_item": 1,
+  "target_reason": "Clarifying the fundamental nature of the architecture helps a beginner understand what REST actually is.",
+  "target_focus": "what kind of concept this thing actually is"
+}

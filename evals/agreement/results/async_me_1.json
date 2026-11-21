@@ -2,27 +2,27 @@
   "items": [
     {
       "item": 1,
-      "status": "covered",
+      "status": "partial",
       "evidence": "Asynchronous execution handles non-blocking I/O operations",
-      "note": "The student explained that asynchronous execution initiates tasks without blocking."
+      "note": "The student mentions non-blocking operations but does not fully define the process of initiating a task without blocking the main execution."
     },
     {
       "item": 2,
-      "status": "covered",
+      "status": "partial",
       "evidence": "allowing single-threaded environments like Node.js to handle thousands of concurrent connections",
-      "note": "The student noted that concurrency happens on a single core using non-blocking operations."
+      "note": "The student hints at concurrency in a single-threaded environment, but lacks explanation of how it occurs using non-blocking operations."
     },
     {
       "item": 3,
       "status": "covered",
       "evidence": "Asynchronous execution handles non-blocking I/O operations",
-      "note": "The student identified input-output tasks as the main target for asynchronous execution."
+      "note": "The student identifies input-output tasks as the main target for asynchronous execution."
     },
     {
       "item": 4,
-      "status": "covered",
+      "status": "partial",
       "evidence": "Tasks are pushed to an event queue and executed when the main call stack is empty",
-      "note": "The student described an event queue processing tasks sequentially when the stack is empty."
+      "note": "The student mentions an event queue and execution timing, but misses detailing how an event loop processes callbacks sequentially."
     },
     {
       "item": 5,
@@ -34,10 +34,10 @@
       "item": 6,
       "status": "missing",
       "evidence": "",
-      "note": "The student did not discuss task scheduling overhead or its impact on short calculations."
+      "note": "The student did not mention task scheduling overhead or its effect on short calculations."
     }
   ],
   "target_item": 5,
-  "target_reason": "Understanding promise objects is essential for knowing how async functions return their results.",
-  "target_focus": "what is returned when the operation starts"
+  "target_reason": "Understanding how syntax returns unresolved promise objects is essential for tracking async results.",
+  "target_focus": "what the code hands back immediately before finishing"
 }

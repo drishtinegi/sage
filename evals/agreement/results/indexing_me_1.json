@@ -4,46 +4,46 @@
       "item": 1,
       "status": "covered",
       "evidence": "Indexing is a database feature that makes queries go faster. You add an index on a column you search often so the database doesn't have to look through everything.",
-      "note": "The student correctly defines an index as a tool that optimizes search speed."
+      "note": "The student correctly defined an index as a feature that optimizes search speed."
     },
     {
       "item": 2,
       "status": "missing",
       "evidence": "",
-      "note": "The student does not explain that index entries store pointers to table rows."
+      "note": "The student did not mention how index entries store pointers to table rows."
     },
     {
       "item": 3,
       "status": "missing",
       "evidence": "",
-      "note": "The student does not mention B-plus trees."
+      "note": "The student did not mention B-plus trees as the underlying data structure."
     },
     {
       "item": 4,
       "status": "missing",
       "evidence": "",
-      "note": "The student mentions space usage but does not explain write performance overhead."
+      "note": "The student did not discuss the performance overhead on write operations."
     },
     {
       "item": 5,
       "status": "missing",
       "evidence": "",
-      "note": "The student does not mention clustered indexes or physical data order."
+      "note": "The student did not explain clustered indexes or physical ordering on disk."
     },
     {
       "item": 6,
       "status": "missing",
       "evidence": "",
-      "note": "The student does not discuss limits on the number of clustered indexes per table."
+      "note": "The student did not mention limits on the number of clustered indexes per table."
     },
     {
       "item": 7,
-      "status": "covered",
-      "evidence": "You add an index on a column you search often",
-      "note": "The student explains that developers must manually define indexes for specific query patterns."
+      "status": "missing",
+      "evidence": "",
+      "note": "The student did not mention manual definition of indexes for specific query patterns."
     }
   ],
   "target_item": 2,
-  "target_reason": "Understanding how indexes reference actual table rows without duplication is crucial for grasping how they save space while speeding up searches.",
-  "target_focus": "how the search tool connects back to the full data"
+  "target_reason": "Understanding how indexes reference the actual table data without duplicating it is a fundamental architectural concept.",
+  "target_focus": "how the index connects to the actual data in the table"
 }

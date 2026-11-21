@@ -4,52 +4,52 @@
       "item": 1,
       "status": "missing",
       "evidence": "",
-      "note": "The student did not mention that Git is a distributed system with local histories."
+      "note": "The student did not mention that Git is a distributed system or that each client maintains a complete local history."
     },
     {
       "item": 2,
       "status": "missing",
       "evidence": "",
-      "note": "The student did not mention hosting platforms like GitHub or distinguish them from Git."
+      "note": "The student did not mention hosting platforms such as GitHub or distinguish Git from them."
     },
     {
       "item": 3,
       "status": "missing",
       "evidence": "",
-      "note": "The student did not explain a staging area for selecting changes."
+      "note": "The student did not mention the staging area or how changes are selected for a commit."
     },
     {
       "item": 4,
       "status": "wrong",
       "evidence": "Git records a delta of only the lines changed in each file rather than storing full file blobs.",
-      "note": "The student explicitly claimed Git uses line-by-line deltas instead of snapshots."
+      "note": "The student explicitly stated the known misconception that Git stores line deltas rather than complete snapshots."
     },
     {
       "item": 5,
       "status": "missing",
       "evidence": "",
-      "note": "The student did not mention unique cryptographic hashes for commits."
+      "note": "The student did not mention unique cryptographic hashes identifying each commit."
     },
     {
       "item": 6,
       "status": "covered",
       "evidence": "Branches are lightweight pointers to specific commits",
-      "note": "The student correctly explained that branches function as lightweight pointers to commits."
+      "note": "The student correctly explained that branches function as lightweight pointers to specific commits."
     },
     {
       "item": 7,
       "status": "missing",
       "evidence": "",
-      "note": "The student did not mention that committing saves changes locally without transmitting to a server."
+      "note": "The student did not mention that committing saves changes locally without transmitting them to a remote server."
     },
     {
       "item": 8,
       "status": "missing",
       "evidence": "",
-      "note": "The student did not explain how merge conflicts arise."
+      "note": "The student did not mention merge conflicts or when they arise."
     }
   ],
   "target_item": 4,
-  "target_reason": "Understanding how history is stored is foundational and the student currently has a wrong misconception about it.",
-  "target_focus": "how the tool actually saves each version of the files over time"
+  "target_reason": "Correcting the misconception about how project history is stored is fundamental to understanding Git's architecture.",
+  "target_focus": "how project history is saved behind the scenes"
 }

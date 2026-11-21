@@ -3,53 +3,53 @@
     {
       "item": 1,
       "status": "covered",
-      "evidence": "arbage collection automatically reclaims heap memory allocated to objects that are no longer accessible",
-      "note": "The student clearly states that garbage collection automatically reclaims memory for unreachable objects."
+      "evidence": "Garbage collection automatically reclaims heap memory allocated to objects that are no longer accessible",
+      "note": "The student correctly states that garbage collection automatically reclaims memory for unreachable objects."
     },
     {
       "item": 2,
       "status": "covered",
-      "evidence": "reclaims heap memory allocated to objects",
-      "note": "The student specifically identifies heap memory as the managed region."
+      "evidence": "reclaims heap memory",
+      "note": "The student explicitly identifies heap memory as the managed region."
     },
     {
       "item": 3,
       "status": "covered",
       "evidence": "no longer accessible from root references like stack frame variables or static references",
-      "note": "The student defines reachability using root references."
+      "note": "The student defines reachability using reference paths from root sets."
     },
     {
       "item": 4,
       "status": "missing",
       "evidence": "",
-      "note": "The student does not mention memory leaks or lingering references."
+      "note": "The student did not mention memory leaks or lingering references."
     },
     {
       "item": 5,
       "status": "missing",
       "evidence": "",
-      "note": "The student does not address the execution timing of garbage collection."
+      "note": "The student did not discuss when garbage collection executes or its timing."
     },
     {
       "item": 6,
       "status": "partial",
       "evidence": "Popular algorithms include mark-and-sweep",
-      "note": "The student names mark-and-sweep but does not describe the marking phase."
+      "note": "The student mentions the mark-and-sweep algorithm by name but does not describe its marking phase."
     },
     {
       "item": 7,
       "status": "covered",
       "evidence": "Generational collection assumes most objects die young, so it divides the heap into young and old generations",
-      "note": "The student explains the weak generational hypothesis and heap division."
+      "note": "The student clearly explains the weak generational hypothesis and heap division."
     },
     {
       "item": 8,
       "status": "missing",
       "evidence": "",
-      "note": "The student mentions pause times but does not identify stop-the-world pauses as an overhead."
+      "note": "The student did not mention stop-the-world pauses or performance overhead."
     }
   ],
   "target_item": 4,
-  "target_reason": "Understanding memory leaks caused by lingering references is crucial since automated collection does not prevent all leaks.",
-  "target_focus": "what happens when old references stay connected to unused items"
+  "target_reason": "Understanding whether memory leaks can still occur helps prevent incorrect assumptions about automatic memory management.",
+  "target_focus": "whether memory leaks can still happen when using this system"
 }

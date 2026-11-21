@@ -1,0 +1,49 @@
+{
+  "items": [
+    {
+      "item": 1,
+      "status": "covered",
+      "evidence": "Instead of scanning every single row in a table to find a specific entry, the database looks up the indexed column in a B-Tree structure to jump straight to the data location.",
+      "note": "The student correctly defines an index as a data structure that speeds up searches."
+    },
+    {
+      "item": 2,
+      "status": "covered",
+      "evidence": "jump straight to the data location",
+      "note": "The student explains that the index points to the data location rather than duplicating full data."
+    },
+    {
+      "item": 3,
+      "status": "partial",
+      "evidence": "B-Tree structure",
+      "note": "The student mentions a B-Tree rather than specifically a B-plus tree."
+    },
+    {
+      "item": 4,
+      "status": "covered",
+      "evidence": "it slightly slows down INSERT and UPDATE statements because the index must be recalculated every time data changes",
+      "note": "The student explains that write operations face overhead because indexes need updating."
+    },
+    {
+      "item": 5,
+      "status": "missing",
+      "evidence": "",
+      "note": "The student does not mention clustered indexes or physical data order."
+    },
+    {
+      "item": 6,
+      "status": "missing",
+      "evidence": "",
+      "note": "The student does not state the limit on clustered indexes per table."
+    },
+    {
+      "item": 7,
+      "status": "missing",
+      "evidence": "",
+      "note": "The student does not mention that developers must manually define indexes for specific patterns."
+    }
+  ],
+  "target_item": 3,
+  "target_reason": "Specifying the exact variant of tree structure is important for understanding relational database implementation details.",
+  "target_focus": "what specific kind of tree structure is used under the hood"
+}

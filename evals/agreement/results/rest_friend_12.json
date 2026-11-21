@@ -10,46 +10,46 @@
       "item": 2,
       "status": "missing",
       "evidence": "",
-      "note": "The student did not explain that resources are identified using unique URIs."
+      "note": "The student did not mention resources being identified using unique URIs."
     },
     {
       "item": 3,
-      "status": "wrong",
-      "evidence": "...maybe a JSON body...",
-      "note": "The student implies that data payloads use JSON, touching on a known misconception."
+      "status": "partial",
+      "evidence": "maybe a JSON body",
+      "note": "The student mentioned JSON but did not state that multiple formats like XML or plain text can be used."
     },
     {
       "item": 4,
       "status": "missing",
       "evidence": "",
-      "note": "The student did not explain that every request must contain all necessary processing context."
+      "note": "The student did not explain statelessness or that requests must contain all necessary context."
     },
     {
       "item": 5,
       "status": "missing",
       "evidence": "",
-      "note": "The student did not state that servers do not store client session state."
+      "note": "The student did not clarify whether servers store client session state between requests."
     },
     {
       "item": 6,
-      "status": "partial",
-      "evidence": "...HTTP request like GET or POST...",
-      "note": "The student mentions verbs but does not explain how they define standard actions on resources."
+      "status": "covered",
+      "evidence": "Client sends an HTTP request like GET or POST with headers",
+      "note": "The student correctly stated that HTTP verbs define standard actions on resources."
     },
     {
       "item": 7,
       "status": "missing",
       "evidence": "",
-      "note": "The student did not explain why POST operations are non-idempotent."
+      "note": "The student mentioned POST but did not explain its idempotency characteristics."
     },
     {
       "item": 8,
       "status": "missing",
       "evidence": "",
-      "note": "The student did not state that responses should indicate cacheability."
+      "note": "The student did not mention caching or whether responses should indicate if data is cacheable."
     }
   ],
   "target_item": 1,
-  "target_reason": "Clarifying the fundamental nature of the architecture helps a beginner understand what REST actually is.",
-  "target_focus": "what kind of concept this thing actually is"
+  "target_reason": "Clarifying what REST actually is prevents treating it as a protocol or technology.",
+  "target_focus": "what kind of concept this architecture actually is"
 }

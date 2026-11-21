@@ -1,0 +1,49 @@
+{
+  "items": [
+    {
+      "item": 1,
+      "status": "covered",
+      "evidence": "a binary search tree is just a binary tree that keeps order",
+      "note": "The student correctly defines the tree as a node-based binary tree data structure."
+    },
+    {
+      "item": 2,
+      "status": "wrong",
+      "evidence": "Everything lower goes to the left and everything higher goes to the right side",
+      "note": "The student falls into the misconception that ordering applies only to immediate children rather than all descendants."
+    },
+    {
+      "item": 3,
+      "status": "covered",
+      "evidence": "If you do an in-order traversal you get all elements in sorted order",
+      "note": "The student explains that in-order traversal visits nodes in ascending sorted order."
+    },
+    {
+      "item": 4,
+      "status": "missing",
+      "evidence": "",
+      "note": "The student did not mention search time complexity."
+    },
+    {
+      "item": 5,
+      "status": "missing",
+      "evidence": "",
+      "note": "The student did not discuss unbalanced tree worst-case performance."
+    },
+    {
+      "item": 6,
+      "status": "missing",
+      "evidence": "",
+      "note": "The student did not explain deletion strategies for nodes with two children."
+    },
+    {
+      "item": 7,
+      "status": "missing",
+      "evidence": "",
+      "note": "The student did not mention how duplicate values are managed."
+    }
+  ],
+  "target_item": 2,
+  "target_reason": "Understanding how the ordering property applies to all descendants is fundamental for maintaining the structure correctly.",
+  "target_focus": "how the left and right sides affect deeper levels"
+}

@@ -3,31 +3,31 @@
     {
       "item": 1,
       "status": "partial",
-      "evidence": "Virtual memory provides an abstraction layer so processes think they have contiguous physical memory.",
-      "note": "The student mentions an abstraction layer but does not clearly explain a separate address space for each process."
+      "evidence": "processes think they have contiguous physical memory",
+      "note": "The student mentions processes thinking they have memory, but does not explain that it provides a separate address space for each process."
     },
     {
       "item": 2,
-      "status": "covered",
-      "evidence": "Pages of virtual memory are loaded into physical RAM frames on demand.",
-      "note": "The student states that virtual memory uses physical RAM to load pages on demand."
+      "status": "missing",
+      "evidence": "",
+      "note": "The student does not mention using secondary storage to simulate extra memory capacity."
     },
     {
       "item": 3,
       "status": "missing",
       "evidence": "",
-      "note": "The student does not mention the isolation of process memory spaces."
+      "note": "The student does not mention that virtual memory isolates process memory spaces from one another."
     },
     {
       "item": 4,
       "status": "covered",
-      "evidence": "modern CPUs include a specialized hardware memory management unit called the MMU specifically to perform virtual address translation.",
-      "note": "The student correctly identifies the MMU as the hardware performing virtual address translation."
+      "evidence": "memory management unit called the MMU specifically to perform virtual address translation",
+      "note": "The student correctly explains that the MMU performs virtual address translation."
     },
     {
       "item": 5,
       "status": "partial",
-      "evidence": "Pages of virtual memory are loaded",
+      "evidence": "Pages of virtual memory",
       "note": "The student mentions pages of virtual memory but does not define them as fixed-size blocks."
     },
     {
@@ -38,21 +38,21 @@
     },
     {
       "item": 7,
-      "status": "covered",
-      "evidence": "It uses page tables to translate addresses.",
-      "note": "The student explains that page tables are used to translate addresses."
+      "status": "partial",
+      "evidence": "uses page tables to translate addresses",
+      "note": "The student mentions page tables for translation but omits that they store mappings from virtual pages to physical frames."
     },
     {
       "item": 8,
       "status": "missing",
       "evidence": "",
-      "note": "The student does not define page faults."
+      "note": "The student does not mention page faults."
     },
     {
       "item": 9,
-      "status": "covered",
-      "evidence": "Pages of virtual memory are loaded into physical RAM frames on demand.",
-      "note": "The student explains that pages are loaded into RAM before use."
+      "status": "partial",
+      "evidence": "Pages of virtual memory are loaded into physical RAM frames on demand",
+      "note": "The student notes that pages are loaded into RAM on demand, but does not explain that missing pages must be fetched before execution due to a fault."
     },
     {
       "item": 10,
@@ -61,7 +61,7 @@
       "note": "The student does not mention the translation lookaside buffer."
     }
   ],
-  "target_item": 1,
-  "target_reason": "Understanding the core abstraction of separate address spaces is fundamental to grasping virtual memory.",
-  "target_focus": "how each running program gets its own private view of storage"
+  "target_item": 2,
+  "target_reason": "Understanding where extra memory capacity comes from is foundational to how virtual memory expands beyond physical RAM limits.",
+  "target_focus": "where the extra memory actually comes from when the computer runs out of space"
 }

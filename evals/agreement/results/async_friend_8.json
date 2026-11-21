@@ -4,40 +4,40 @@
       "item": 1,
       "status": "covered",
       "evidence": "Asynchronous programming lets a system execute tasks without blocking the execution thread",
-      "note": "The student correctly defined asynchronous programming as initiating a task without blocking the main execution."
+      "note": "The student correctly defines asynchronous tasks as running without blocking the main execution."
     },
     {
       "item": 2,
       "status": "missing",
       "evidence": "",
-      "note": "The student did not explain that concurrency can occur on a single CPU core using non-blocking operations."
+      "note": "The student does not mention concurrency on a single CPU core."
     },
     {
       "item": 3,
       "status": "covered",
-      "evidence": "while waiting for long I/O operations like database queries or network requests.",
-      "note": "The student successfully identified input-output tasks as the main target for asynchronous execution."
+      "evidence": "long I/O operations like database queries or network requests",
+      "note": "The student identifies input-output tasks as the main target."
     },
     {
       "item": 4,
       "status": "partial",
-      "evidence": "or event loops",
-      "note": "The event loop is only briefly named without explaining how it processes callbacks sequentially from a queue."
+      "evidence": "event loops",
+      "note": "The student mentions event loops but does not explain how they process callbacks sequentially from a queue."
     },
     {
       "item": 5,
       "status": "partial",
       "evidence": "using promises",
-      "note": "Promises are mentioned in relation to async execution, but it is not stated that async syntax returns unresolved promise objects."
+      "note": "The student mentions promises but does not state that async syntax returns unresolved promise objects."
     },
     {
       "item": 6,
       "status": "missing",
       "evidence": "",
-      "note": "The student did not mention that task scheduling overhead can reduce speed for short calculations."
+      "note": "The student does not mention task scheduling overhead or speed impacts for short calculations."
     }
   ],
   "target_item": 2,
-  "target_reason": "Understanding how concurrency happens on a single core is essential for grasping the mechanics of non-blocking execution.",
-  "target_focus": "how multiple things happen on one processing part"
+  "target_reason": "Understanding how single-core concurrency works is fundamental to seeing how non-blocking operations function.",
+  "target_focus": "how multiple things happen on a single processor core"
 }

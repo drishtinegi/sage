@@ -1,0 +1,55 @@
+{
+  "items": [
+    {
+      "item": 1,
+      "status": "missing",
+      "evidence": "",
+      "note": "The student did not define what a deadlock is."
+    },
+    {
+      "item": 2,
+      "status": "missing",
+      "evidence": "",
+      "note": "The student did not mention starvation."
+    },
+    {
+      "item": 3,
+      "status": "covered",
+      "evidence": "Deadlocks require four conditions: mutual exclusion",
+      "note": "Mutual exclusion is correctly identified as a necessary condition."
+    },
+    {
+      "item": 4,
+      "status": "covered",
+      "evidence": "hold and wait",
+      "note": "Hold and wait is correctly identified as a necessary condition."
+    },
+    {
+      "item": 5,
+      "status": "covered",
+      "evidence": "no preemption",
+      "note": "No preemption is correctly identified as a necessary condition."
+    },
+    {
+      "item": 6,
+      "status": "covered",
+      "evidence": "and circular wait",
+      "note": "Circular wait is correctly identified as a necessary condition."
+    },
+    {
+      "item": 7,
+      "status": "missing",
+      "evidence": "",
+      "note": "The student did not discuss resource allocation graphs."
+    },
+    {
+      "item": 8,
+      "status": "missing",
+      "evidence": "",
+      "note": "The student did not mention deadlock avoidance or resource demands."
+    }
+  ],
+  "target_item": 1,
+  "target_reason": "Defining what a deadlock actually is provides the fundamental context for understanding all of its conditions.",
+  "target_focus": "what happens when these conditions cause a standstill"
+}

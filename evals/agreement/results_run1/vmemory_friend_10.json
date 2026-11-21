@@ -1,0 +1,67 @@
+{
+  "items": [
+    {
+      "item": 1,
+      "status": "partial",
+      "evidence": "Virtual memory provides an abstraction layer so processes think they have contiguous physical memory.",
+      "note": "The student mentions an abstraction layer but does not clearly explain a separate address space for each process."
+    },
+    {
+      "item": 2,
+      "status": "covered",
+      "evidence": "Pages of virtual memory are loaded into physical RAM frames on demand.",
+      "note": "The student states that virtual memory uses physical RAM to load pages on demand."
+    },
+    {
+      "item": 3,
+      "status": "missing",
+      "evidence": "",
+      "note": "The student does not mention the isolation of process memory spaces."
+    },
+    {
+      "item": 4,
+      "status": "covered",
+      "evidence": "modern CPUs include a specialized hardware memory management unit called the MMU specifically to perform virtual address translation.",
+      "note": "The student correctly identifies the MMU as the hardware performing virtual address translation."
+    },
+    {
+      "item": 5,
+      "status": "partial",
+      "evidence": "Pages of virtual memory are loaded",
+      "note": "The student mentions pages of virtual memory but does not define them as fixed-size blocks."
+    },
+    {
+      "item": 6,
+      "status": "partial",
+      "evidence": "physical RAM frames",
+      "note": "The student mentions physical RAM frames but does not define them as fixed-size blocks."
+    },
+    {
+      "item": 7,
+      "status": "covered",
+      "evidence": "It uses page tables to translate addresses.",
+      "note": "The student explains that page tables are used to translate addresses."
+    },
+    {
+      "item": 8,
+      "status": "missing",
+      "evidence": "",
+      "note": "The student does not define page faults."
+    },
+    {
+      "item": 9,
+      "status": "covered",
+      "evidence": "Pages of virtual memory are loaded into physical RAM frames on demand.",
+      "note": "The student explains that pages are loaded into RAM before use."
+    },
+    {
+      "item": 10,
+      "status": "missing",
+      "evidence": "",
+      "note": "The student does not mention the translation lookaside buffer."
+    }
+  ],
+  "target_item": 1,
+  "target_reason": "Understanding the core abstraction of separate address spaces is fundamental to grasping virtual memory.",
+  "target_focus": "how each running program gets its own private view of storage"
+}

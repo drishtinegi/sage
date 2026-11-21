@@ -1,0 +1,67 @@
+{
+  "items": [
+    {
+      "item": 1,
+      "status": "missing",
+      "evidence": "",
+      "note": "The student did not mention an abstraction of a separate address space for each process."
+    },
+    {
+      "item": 2,
+      "status": "missing",
+      "evidence": "",
+      "note": "The student did not state that secondary storage is used to simulate extra memory capacity."
+    },
+    {
+      "item": 3,
+      "status": "missing",
+      "evidence": "",
+      "note": "The student did not explain the isolation of process memory spaces."
+    },
+    {
+      "item": 4,
+      "status": "covered",
+      "evidence": "the MMU translates virtual addresses to physical ones on every memory access",
+      "note": "The student correctly states that the memory management unit handles virtual address translation."
+    },
+    {
+      "item": 5,
+      "status": "covered",
+      "evidence": "split memory into fixed-size chunks called pages",
+      "note": "The student correctly defines a page as a fixed-size block of virtual memory."
+    },
+    {
+      "item": 6,
+      "status": "covered",
+      "evidence": "physical memory frames",
+      "note": "The student correctly mentions frames as part of physical memory."
+    },
+    {
+      "item": 7,
+      "status": "covered",
+      "evidence": "Page tables store these mappings",
+      "note": "The student correctly explains that page tables store the mappings from virtual pages to physical frames."
+    },
+    {
+      "item": 8,
+      "status": "missing",
+      "evidence": "",
+      "note": "The student did not mention page faults."
+    },
+    {
+      "item": 9,
+      "status": "missing",
+      "evidence": "",
+      "note": "The student did not explain that missing pages must be fetched into RAM before execution."
+    },
+    {
+      "item": 10,
+      "status": "missing",
+      "evidence": "",
+      "note": "The student did not mention the translation lookaside buffer."
+    }
+  ],
+  "target_item": 1,
+  "target_reason": "Explaining that each process gets its own separate address space is fundamental to understanding virtual memory.",
+  "target_focus": "how each program gets its own private space"
+}

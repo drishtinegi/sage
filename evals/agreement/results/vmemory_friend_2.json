@@ -4,64 +4,64 @@
       "item": 1,
       "status": "missing",
       "evidence": "",
-      "note": "The student does not mention that virtual memory provides a separate address space for each process."
+      "note": "The student did not mention separate address spaces for each process."
     },
     {
       "item": 2,
       "status": "covered",
-      "evidence": "Virtual memory is a technique that lets the system execute processes that don't fit entirely into physical RAM.",
-      "note": "The student explains that secondary storage is used to simulate extra memory capacity."
+      "evidence": "Virtual memory is a technique that lets the system execute processes that don't fit entirely into physical RAM. ... the OS pulls that page from the hard drive or SSD.",
+      "note": "The student explained using secondary storage to extend memory capacity."
     },
     {
       "item": 3,
       "status": "missing",
       "evidence": "",
-      "note": "The student does not state that process memory spaces are isolated from one another."
+      "note": "The student did not mention isolating process memory spaces from one another."
     },
     {
       "item": 4,
       "status": "missing",
       "evidence": "",
-      "note": "The student does not mention the memory management unit or its role in translation."
+      "note": "The student did not mention the memory management unit performing address translation."
     },
     {
       "item": 5,
       "status": "missing",
       "evidence": "",
-      "note": "The student mentions pages being pulled, but does not define a page as a fixed-size block of virtual memory."
+      "note": "The student did not define a page as a fixed-size block of virtual memory."
     },
     {
       "item": 6,
       "status": "missing",
       "evidence": "",
-      "note": "The student does not define what a frame is."
+      "note": "The student did not define a frame as a fixed-size block of physical memory."
     },
     {
       "item": 7,
       "status": "covered",
       "evidence": "It maps virtual addresses used by the application into physical addresses in RAM using page tables.",
-      "note": "The student explains that page tables store mappings from virtual addresses to physical addresses."
+      "note": "The student explained that page tables store mappings from virtual to physical addresses."
     },
     {
       "item": 8,
-      "status": "partial",
-      "evidence": "a page fault occurs",
-      "note": "The student names a page fault but does not define it as a routine interrupt triggered by a missing page."
+      "status": "covered",
+      "evidence": "When a program accesses memory not currently loaded in physical RAM, a page fault occurs",
+      "note": "The student defined a page fault as happening when a page is missing."
     },
     {
       "item": 9,
       "status": "covered",
-      "evidence": "the OS pulls that page from the hard drive or SSD",
-      "note": "The student explains that missing pages must be fetched before execution."
+      "evidence": "the OS pulls that page from the hard drive or SSD.",
+      "note": "The student explained that missing pages are fetched before execution."
     },
     {
       "item": 10,
       "status": "missing",
       "evidence": "",
-      "note": "The student does not mention the translation lookaside buffer."
+      "note": "The student did not mention the translation lookaside buffer."
     }
   ],
   "target_item": 1,
-  "target_reason": "Item 1 has the highest weight (w3) and is missing, forming the core foundation of virtual memory address spaces.",
-  "target_focus": "how each running program gets its own private space"
+  "target_reason": "Understanding how each process gets its own separate address space is fundamental to how virtual memory manages multiple programs.",
+  "target_focus": "how each program gets its own separate memory area"
 }

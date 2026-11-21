@@ -10,46 +10,46 @@
       "item": 2,
       "status": "missing",
       "evidence": "",
-      "note": "The student does not mention how resources are identified using unique URIs."
+      "note": "The student did not mention resources or URIs."
     },
     {
       "item": 3,
       "status": "missing",
       "evidence": "",
-      "note": "The student does not mention data payload formats like XML or plain text."
+      "note": "The student did not mention data payload formats."
     },
     {
       "item": 4,
       "status": "covered",
       "evidence": "every request must contain full authorization credentials",
-      "note": "The student explains that requests must contain all necessary processing context."
+      "note": "The student explains that requests contain necessary processing context."
     },
     {
       "item": 5,
       "status": "wrong",
       "evidence": "REST servers maintain active user session state in memory across requests",
-      "note": "The student contradicts themselves and holds a known misconception that servers store session state in memory."
+      "note": "The student explicitly states a known misconception that servers store session state between requests."
     },
     {
       "item": 6,
       "status": "missing",
       "evidence": "",
-      "note": "The student does not discuss HTTP verbs or standard actions on resources."
+      "note": "The student did not mention HTTP verbs."
     },
     {
       "item": 7,
       "status": "missing",
       "evidence": "",
-      "note": "The student does not explain POST operations or their idempotency."
+      "note": "The student did not mention POST operations or idempotency."
     },
     {
       "item": 8,
       "status": "missing",
       "evidence": "",
-      "note": "The student does not state that responses should indicate whether data is cacheable."
+      "note": "The student did not mention caching."
     }
   ],
-  "target_item": 2,
-  "target_reason": "Understanding how resources are identified is fundamental to how clients and servers interact in this architecture.",
-  "target_focus": "how to find a specific piece of information on the web"
+  "target_item": 5,
+  "target_reason": "The student expressed a major misconception about servers storing user sessions.",
+  "target_focus": "what happens to user data between requests"
 }

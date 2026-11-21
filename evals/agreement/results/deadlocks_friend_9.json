@@ -4,52 +4,52 @@
       "item": 1,
       "status": "covered",
       "evidence": "If one task needs something that another task is currently holding, and that second task is also waiting on the first one, nothing moves.",
-      "note": "The student defines deadlock as tasks stuck waiting on resources held by each other."
+      "note": "The student correctly described tasks permanently blocked waiting for resources held by each other."
     },
     {
       "item": 2,
       "status": "missing",
       "evidence": "",
-      "note": "The student does not mention starvation."
+      "note": "The student did not mention starvation."
     },
     {
       "item": 3,
-      "status": "missing",
-      "evidence": "",
-      "note": "The student does not mention mutual exclusion."
+      "status": "partial",
+      "evidence": "one task needs something that another task is currently holding",
+      "note": "The student hinted at mutual exclusion by mentioning a held resource, but did not identify it as a necessary condition."
     },
     {
       "item": 4,
-      "status": "missing",
-      "evidence": "",
-      "note": "The student does not mention the hold-and-wait condition."
+      "status": "partial",
+      "evidence": "needs something that another task is currently holding, and that second task is also waiting",
+      "note": "The student touched on holding and waiting, but did not name or fully explain the condition."
     },
     {
       "item": 5,
       "status": "missing",
       "evidence": "",
-      "note": "The student does not mention non-preemption."
+      "note": "The student did not mention non-preemption."
     },
     {
       "item": 6,
-      "status": "missing",
-      "evidence": "",
-      "note": "The student does not mention circular wait."
+      "status": "partial",
+      "evidence": "that second task is also waiting on the first one",
+      "note": "The student described a simple two-way circular wait in everyday terms without calling it out as a necessary condition."
     },
     {
       "item": 7,
       "status": "missing",
       "evidence": "",
-      "note": "The student does not discuss resource allocation graphs."
+      "note": "The student did not mention resource allocation graphs."
     },
     {
       "item": 8,
       "status": "missing",
       "evidence": "",
-      "note": "The student does not discuss deadlock avoidance."
+      "note": "The student did not discuss deadlock avoidance."
     }
   ],
   "target_item": 3,
-  "target_reason": "Identifying necessary conditions is crucial for understanding what causes the system to freeze.",
-  "target_focus": "what must be true about how tasks share things"
+  "target_reason": "Mutual exclusion is a foundational necessary condition that explains why tasks cannot share resources simultaneously.",
+  "target_focus": "what happens when two tasks try to use the same thing at the exact same time"
 }

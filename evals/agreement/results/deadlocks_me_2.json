@@ -4,7 +4,7 @@
       "item": 1,
       "status": "missing",
       "evidence": "",
-      "note": "The student did not define what a deadlock is."
+      "note": "The student did not provide a definition for deadlock."
     },
     {
       "item": 2,
@@ -15,26 +15,26 @@
     {
       "item": 3,
       "status": "covered",
-      "evidence": "Deadlocks require four conditions: mutual exclusion",
-      "note": "Mutual exclusion is correctly identified as a necessary condition."
+      "evidence": "mutual exclusion",
+      "note": "The student correctly identified mutual exclusion as a required condition."
     },
     {
       "item": 4,
       "status": "covered",
       "evidence": "hold and wait",
-      "note": "Hold and wait is correctly identified as a necessary condition."
+      "note": "The student correctly identified hold and wait as a required condition."
     },
     {
       "item": 5,
       "status": "covered",
       "evidence": "no preemption",
-      "note": "No preemption is correctly identified as a necessary condition."
+      "note": "The student correctly identified no preemption as a required condition."
     },
     {
       "item": 6,
       "status": "covered",
-      "evidence": "and circular wait",
-      "note": "Circular wait is correctly identified as a necessary condition."
+      "evidence": "circular wait",
+      "note": "The student correctly identified circular wait as a required condition."
     },
     {
       "item": 7,
@@ -46,10 +46,10 @@
       "item": 8,
       "status": "missing",
       "evidence": "",
-      "note": "The student did not mention deadlock avoidance or resource demands."
+      "note": "The student did not explain deadlock avoidance or resource demands."
     }
   ],
   "target_item": 1,
-  "target_reason": "Defining what a deadlock actually is provides the fundamental context for understanding all of its conditions.",
-  "target_focus": "what happens when these conditions cause a standstill"
+  "target_reason": "Defining deadlock is foundational before discussing its necessary conditions.",
+  "target_focus": "what a deadlock actually is and when it happens"
 }

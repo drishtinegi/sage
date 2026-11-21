@@ -4,52 +4,52 @@
       "item": 1,
       "status": "missing",
       "evidence": "",
-      "note": "The student did not mention that REST is an architectural style."
+      "note": "The student mentions endpoints and HTTP verbs, but does not state that REST is an architectural style rather than a protocol."
     },
     {
       "item": 2,
       "status": "missing",
       "evidence": "",
-      "note": "The student did not mention that resources are identified using unique URIs."
+      "note": "The student references endpoints but does not explain that resources are identified using unique URIs."
     },
     {
       "item": 3,
       "status": "partial",
       "evidence": "usually formatted as JSON",
-      "note": "The student mentioned JSON but did not state that multiple formats like XML or plain text can be used."
+      "note": "The student mentions JSON format but misses stating that multiple formats like XML or plain text can be used."
     },
     {
       "item": 4,
       "status": "covered",
-      "evidence": "each request contains all the information needed to fulfill it",
-      "note": "The student correctly explained that every request must contain all necessary processing context."
+      "evidence": "meaning each request contains all the information needed to fulfill it",
+      "note": "The student clearly explains that every request contains all necessary processing context."
     },
     {
       "item": 5,
       "status": "covered",
-      "evidence": "the server doesn't remember previous requests",
-      "note": "The student explained that servers do not store client session state between requests."
+      "evidence": "so the server doesn't remember previous requests",
+      "note": "The student states that servers do not store client session state between requests."
     },
     {
       "item": 6,
       "status": "covered",
       "evidence": "REST uses standard HTTP verbs: GET to retrieve data, POST to create new entries, PUT or PATCH to update, and DELETE to remove",
-      "note": "The student correctly stated that HTTP verbs define standard actions on resources."
+      "note": "The student correctly explains how HTTP verbs define standard actions on resources."
     },
     {
       "item": 7,
       "status": "missing",
       "evidence": "",
-      "note": "The student did not explain the idempotency of POST operations."
+      "note": "The student mentions POST creates new entries but does not explain idempotency or why repeated requests alter state."
     },
     {
       "item": 8,
       "status": "missing",
       "evidence": "",
-      "note": "The student did not state that responses should explicitly indicate whether data is cacheable."
+      "note": "The student completely omits any mention of caching or whether data is cacheable."
     }
   ],
-  "target_item": 1,
-  "target_reason": "Clarifying the fundamental nature of REST as an architectural style is crucial for building a correct conceptual model.",
-  "target_focus": "what kind of system concept this actually is"
+  "target_item": 8,
+  "target_reason": "Understanding how responses indicate cacheability helps optimize performance and reduce unnecessary server load.",
+  "target_focus": "how the system handles saving and reusing previously fetched responses"
 }

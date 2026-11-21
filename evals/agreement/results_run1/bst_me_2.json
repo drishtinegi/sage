@@ -1,0 +1,49 @@
+{
+  "items": [
+    {
+      "item": 1,
+      "status": "partial",
+      "evidence": "BSTs are tree data structures.",
+      "note": "The student mentions they are tree data structures but omits the node-based definition."
+    },
+    {
+      "item": 2,
+      "status": "wrong",
+      "evidence": "Left node is smaller, right node is larger.",
+      "note": "The student falls for the misconception that the rule only applies to immediate children rather than all descendants."
+    },
+    {
+      "item": 3,
+      "status": "missing",
+      "evidence": "",
+      "note": "The student did not mention in-order traversal or ascending sorted order."
+    },
+    {
+      "item": 4,
+      "status": "covered",
+      "evidence": "Search insertion and deletion are logarithmic O(log n) time complexity on average",
+      "note": "The student correctly stated the average time complexity for search operations."
+    },
+    {
+      "item": 5,
+      "status": "covered",
+      "evidence": "degnerates to O(n) linear if tree becomes unbalanced like a linked list.",
+      "note": "The student correctly explained the worst-case time complexity for unbalanced trees."
+    },
+    {
+      "item": 6,
+      "status": "missing",
+      "evidence": "",
+      "note": "The student completely omitted the deletion of a node with two children."
+    },
+    {
+      "item": 7,
+      "status": "missing",
+      "evidence": "",
+      "note": "The student did not mention how duplicate values are handled."
+    }
+  ],
+  "target_item": 2,
+  "target_reason": "Correcting the descendant ordering misconception is fundamental to understanding how data is structured and found across the entire tree.",
+  "target_focus": "how values relate further down the tree branches"
+}

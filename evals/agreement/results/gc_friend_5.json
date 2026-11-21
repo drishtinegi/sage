@@ -3,53 +3,53 @@
     {
       "item": 1,
       "status": "covered",
-      "evidence": "identify objects that are no longer reachable by the program and reclaims their memory space",
-      "note": "The student successfully explains that garbage collection automatically reclaims heap memory for unreachable objects."
+      "evidence": "reclaims their memory space",
+      "note": "The student explains that garbage collection automatically reclaims memory occupied by unreachable objects."
     },
     {
       "item": 2,
       "status": "covered",
-      "evidence": "It scans heap memory to identify objects",
-      "note": "The student correctly identifies heap memory as the specific region managed by garbage collection."
+      "evidence": "It scans heap memory",
+      "note": "The student correctly identifies heap memory as the specific region managed."
     },
     {
       "item": 3,
       "status": "partial",
       "evidence": "no longer reachable by the program",
-      "note": "The student mentions reachability but omits how reachability is defined using reference paths from root sets."
+      "note": "The student mentions reachability but does not explain reference paths from root sets."
     },
     {
       "item": 4,
       "status": "wrong",
-      "evidence": "reclaims their memory space so you don't get memory leaks.",
-      "note": "The student states a known misconception that garbage collection completely prevents memory leaks."
+      "evidence": "so you don't get memory leaks",
+      "note": "The student repeats the known misconception that garbage collection completely eliminates memory leaks."
     },
     {
       "item": 5,
       "status": "missing",
       "evidence": "",
-      "note": "The student does not explain the non-deterministic timing of garbage collection execution."
+      "note": "The student did not mention when or how often garbage collection runs."
     },
     {
       "item": 6,
       "status": "covered",
       "evidence": "Mark-and-sweep is a common algorithm where it first marks reachable objects and sweeps unreferenced ones away.",
-      "note": "The student accurately describes the marking phase of mark-and-sweep."
+      "note": "The student clearly describes the marking phase of mark-and-sweep."
     },
     {
       "item": 7,
       "status": "missing",
       "evidence": "",
-      "note": "The student does not mention the weak generational hypothesis."
+      "note": "The student did not mention generational collectors or object lifespans."
     },
     {
       "item": 8,
       "status": "missing",
       "evidence": "",
-      "note": "The student does not identify stop-the-world pauses."
+      "note": "The student did not mention performance overheads like stop-the-world pauses."
     }
   ],
   "target_item": 4,
-  "target_reason": "The student holds a major misconception that garbage collection completely prevents memory leaks, which must be corrected.",
-  "target_focus": "what happens to unused items that still have active connections"
+  "target_reason": "The student claims garbage collection prevents all memory leaks, which is a known misconception.",
+  "target_focus": "how some unused items can still stay stuck in memory"
 }
