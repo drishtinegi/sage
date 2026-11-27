@@ -78,6 +78,44 @@ function RevisionPlan({ sessionId }) {
   );
 }
 
+function FeedbackForm({ sessionId }) {
+  const [q, setQ] = useState(0);
+  const [r, setR] = useState(0);
+  const [comment, setComment] = useState("");
+  const [done, setDone] = useState(false);
+  const [error, setError] = useState("");
+
+  async function submit(e) {
+    e.preventDefault();
+    try {
+      await api.sendFeedback(sessionId, { question_rating: q, report_rating: r, comment });
+      setDone(true);
+    } catch (err) {
+      setError(err.message);
+    }
+  }
+
+  if (done) return <p className="hint">Thank you for the feedback!</p>;
+  const stars = (val, set) => (
+    <span>
+      {[1, 2, 3, 4, 5].map((n) => (
+        <button type="button" key={n} className={`chip ${val === n ? "on" : ""}`} onClick={() => set(n)}>{n}</button>
+      ))}
+    </span>
+  );
+  return (
+    <form onSubmit={submit} className="plan">
+      <h3>Quick feedback (1 = poor, 5 = great)</h3>
+      <p>Were the beginner's questions natural? {stars(q, setQ)}</p>
+      <p>Did the report match how you think you did? {stars(r, setR)}</p>
+      <textarea className="input" rows={2} placeholder="Anything confusing or wrong? (optional)"
+        value={comment} onChange={(e) => setComment(e.target.value)} />
+      <button className="btn" disabled={!q || !r}>Send feedback</button>
+      {error && <p className="error">{error}</p>}
+    </form>
+  );
+}
+
 export default function ReportScreen({ report, onRetry, onNewTopic }) {
   const counts = report.items.reduce((acc, i) => {
     acc[i.status] = (acc[i.status] || 0) + 1;
@@ -121,6 +159,8 @@ export default function ReportScreen({ report, onRetry, onNewTopic }) {
           </li>
         ))}
       </ul>
+
+      <FeedbackForm sessionId={report.session_id} />
 
       <div className="row">
         <button className="btn" onClick={onRetry}>Retry this topic</button>

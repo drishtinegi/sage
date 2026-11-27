@@ -4,6 +4,7 @@ import time
 from datetime import datetime
 import re
 
+
 from fastapi import APIRouter, Depends, HTTPException, Header
 from sqlalchemy.orm import Session, object_session
 from sqlalchemy import select
@@ -11,11 +12,11 @@ from sqlalchemy.exc import IntegrityError
 
 from db import get_db
 from evaluator import evaluate, score
-from models import ItemStatus, StudySession, Topic, Turn, Plan
+from models import ItemStatus, StudySession, Topic, Turn, Plan, Feedback
 from persona import ask_beginner
 from schemas import (
     ConceptMap, EvalResult, ItemEval, ReportItem, ReportOut, RubricItem as RubricSpec,
-    SessionCreate, SessionOut, TopicBrief, TurnCreate, TurnOut, MessageOut, SessionState, MisconceptionShown, PlanOut, PlanStepOut, HistoryItem
+    SessionCreate, SessionOut, TopicBrief, TurnCreate, TurnOut, MessageOut, SessionState, MisconceptionShown, PlanOut, PlanStepOut, HistoryItem, FeedbackIn
 )
 from report_writer import write_plan
 
@@ -297,3 +298,20 @@ def history(db: Session = Depends(get_db), learner: str | None = Depends(learner
             ended_by=r.ended_by or "", ended_at=r.ended_at,
         ))
     return list(reversed(out))[:30]
+
+
+@router.post("/{session_id}/feedback")
+def add_feedback(session_id: int, body: FeedbackIn, db: Session = Depends(get_db),
+                 learner: str | None = Depends(learner_id)):
+    s = get_session(db, session_id, learner)
+    if s.status == "active":
+        raise HTTPException(409, "finish the session first")
+    existing = db.scalars(select(Feedback).where(Feedback.session_id == s.id)).first()
+    if existing:
+        existing.question_rating = body.question_rating
+        existing.report_rating = body.report_rating
+        existing.comment = body.comment
+    else:
+        db.add(Feedback(session_id=s.id, **body.model_dump()))
+    db.commit()
+    return {"ok": True}

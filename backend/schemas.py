@@ -150,3 +150,9 @@ class HistoryItem(BaseModel):
     score: float
     ended_by: str
     ended_at: datetime | None = None
+    
+    
+class FeedbackIn(BaseModel):
+    question_rating: int = Field(ge=1, le=5)
+    report_rating: int = Field(ge=1, le=5)
+    comment: str = Field(default="", max_length=1000)

@@ -92,3 +92,14 @@ class Plan(Base):
     misconceptions: Mapped[list] = mapped_column(JSON, default=list)
     steps: Mapped[list] = mapped_column(JSON, default=list)  # [{item, kind, why, practice_prompt}] in priority order
     created_at: Mapped[datetime] = mapped_column(default=datetime.utcnow)
+
+
+class Feedback(Base):
+    __tablename__ = "feedback"
+
+    id: Mapped[int] = mapped_column(primary_key=True)
+    session_id: Mapped[int] = mapped_column(ForeignKey("sessions.id"), unique=True)
+    question_rating: Mapped[int]      # 1 to 5: were the beginner's questions natural?
+    report_rating: Mapped[int]        # 1 to 5: did the report match how you did?
+    comment: Mapped[str] = mapped_column(Text, default="")
+    created_at: Mapped[datetime] = mapped_column(default=datetime.utcnow)

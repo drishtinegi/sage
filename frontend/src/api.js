@@ -60,4 +60,5 @@ export const api = {
   getSession: (sessionId) => request(`/sessions/${sessionId}`),
   getPlan: (sessionId) => once(`plan-${sessionId}`, () => request(`/sessions/${sessionId}/plan`)),
   history: () => request("/history"),
+  sendFeedback: (sessionId, data) => post(`/sessions/${sessionId}/feedback`, data),
 };
