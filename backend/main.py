@@ -21,13 +21,16 @@ app.include_router(sessions_router)
 
 app.include_router(history_router)
 
+origins = ["http://localhost:5173", "http://127.0.0.1:5173"]
+if os.getenv("FRONTEND_URL"):
+    origins.append(os.getenv("FRONTEND_URL"))
+
 app.add_middleware(
     CORSMiddleware,
-    allow_origins=["http://localhost:5173", "http://127.0.0.1:5173"],
+    allow_origins=origins,
     allow_methods=["*"],
     allow_headers=["*"],
 )
-
 
 def to_out(topic: Topic) -> TopicOut:
     count = sum(1 for i in topic.items if not i.is_misconception)
